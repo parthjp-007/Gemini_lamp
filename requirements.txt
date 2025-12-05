@@ -1,0 +1,7 @@
+google-generativeai
+SpeechRecognition
+pyttsx3
+pvporcupine
+pyaudio
+Pillow
+python-dotenv
